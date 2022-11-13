@@ -1,5 +1,6 @@
-# 📚 Bitácora S2: 08/11
+## 📚 Bitácora S2: 08/11
 ***
+
 ### 💬 Actividades de la sesión
 
 
