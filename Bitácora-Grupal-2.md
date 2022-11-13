@@ -71,7 +71,7 @@ def callback_voz(self, msg):
 			if self.ejecutar_instruccion(texto, inst, v_lin, v_ang, tiempo):
 				return 
 ```
-> Se completaron las tareas asignadas en la planificación y se avanzó en lo planificado para la semana siguiente. ✅
+> Se completaron las tareas asignadas en la [planificación](https://docs.google.com/spreadsheets/d/1y9eH0YocdEpIKPlwLMZI3NYAy2QSoQ-naXW7haQ45aI/edit#gid=0) y se avanzó en lo planificado para la semana siguiente. ✅
 
 ### ➡️ Observaciones
 Dejamos propuesto para la siguiente sesión la implementación de la función volver que deshace el último movimiento y la función baile.
