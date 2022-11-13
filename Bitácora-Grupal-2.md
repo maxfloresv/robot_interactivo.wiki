@@ -75,6 +75,7 @@ Algunas dificultades que tuvimos al implementar este código fueron:
 * Al recibir una instrucción, la instrucción sólo se ejecutaba por un periodo corto de tiempo. [_Nota_: Ya fue solucionado. Ahora cada instrucción tendrá un tiempo que deberemos definir en la próxima sesión].
 * Si el Duckiebot recibía una instrucción con una letra o dos de diferencia con respecto a las palabras clave, el Duckiebot no ejecutaba la instrucción. [_Nota_: También fue solucionado. Se implementó el algoritmo de la distancia de Levenshtein para minimizar el error de lectura de instrucciones].
 * El freno de emergencia no funcionaba bien, por lo que al ejecutar una instrucción indefinida, las ruedas no paraban de girar, aun así si parábamos el programa con `Ctrl+C`. Ya fue solucionado.
+* La mayoría de los micrófonos utilizados no eran reconocidos en las pruebas de sonido, incluso en los puertos usb funcionales, sin embargo, esto no fue un impedimento en nuestro trabajo pues logramos conseguirnos otro siempre que fue necesario.
 
 ### 💻 Posterior a la sesión
 * Implementamos la función `levenshtein` la cual calcula la distancia entre dos strings utilizando la distancia de Levenshtein.
