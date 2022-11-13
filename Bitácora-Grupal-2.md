@@ -42,7 +42,7 @@ Algunas dificultades que tuvimos al implementar este código fueron:
 ### 💻 Posterior a la sesión
 * Implementamos la función levenshtein la cual calcula la distancia entre dos strings utilizando la distancia de Levenshtein.
 * Agregamos la función ` ejecutar_instruccion(self, texto, instruccion, v_lin, v_ang, t)` la cual ejecuta una instruccion que se haya pedido, devolviendo False si NO coincide y True si es la indicada. Aquí se utilizó la función anterior para que la función se ejecute aunque haya un error pequeño en la palabra detectada. 
-* Modificamos la función `callback_voz(self, msg)` de forma en que se simplifica la forma de agregar nuevas instrucciones:
+* Modificamos la función `callback_voz(self, msg)` de forma en que se simplifica la forma de agregar nuevas instrucciones y logra que la instrucción se repita por el tiempo determinado:
 
 ```py
 def callback_voz(self, msg):
