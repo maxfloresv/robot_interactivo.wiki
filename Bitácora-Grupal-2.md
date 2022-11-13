@@ -6,13 +6,16 @@ Se realizó una [lista](https://docs.google.com/document/d/1Bacqa_tF4BXtwIa3GspW
 ### 💬 Actividades de la sesión
 * Calculamos el tiempo en que el duckiebot se demoraba en dar una vuelta completa.
 * Se agregó la función tiempo:
+
 ```py
 def tiempo(angulo):
 			return 1000 * angulo / ((2 * math.pi)/1.2)
 ```
+
 La cual fue utilizada para obtener el tiempo en que se demora en dar una vuelta con cierto ángulo.
 * Se agregaron listas con los sinónimos de cada palabra clave para que si se identifica alguna de estas palabras, se realice la instrucción.
-´´´py
+
+```py
 if texto in izquierda:
 			self.instrucciones.append(inst_inversa["izquierda"])	
 
@@ -39,7 +42,8 @@ Algunas dificultades que tuvimos al implementar este código fueron:
 * Implementamos la función levenshtein la cual calcula la distancia entre dos strings utilizando la distancia de Levenshtein.
 * Agregamos la función ` ejecutar_instruccion(self, texto, instruccion, v_lin, v_ang, t)` la cual ejecuta una instruccion que se haya pedido, devolviendo False si NO coincide y True si es la indicada. Aquí se utilizó la función anterior para que la función se ejecute aunque haya un error pequeño en la palabra detectada. 
 * Modificamos la función `callback_voz(self, msg)` de forma en que se simplifica la forma de agregar nuevas instrucciones:
-´´´py
+
+```py
 def callback_voz(self, msg):
 		texto = msg.data
 		
