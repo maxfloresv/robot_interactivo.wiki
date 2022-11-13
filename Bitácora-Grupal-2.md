@@ -4,17 +4,69 @@
 Se realizó una [lista](https://docs.google.com/document/d/1Bacqa_tF4BXtwIa3GspWNEMf231FoHFa7zg317NV9h0/edit) con palabras calve para los distintos comandos por voz y se incluyeron algunos sinónimos de éstas. Además, se le agregó lo que realiza cada instrucción sólo en el caso de ser necesario.
 
 ### 💬 Actividades de la sesión
-Se agregó la función tiempo:
+* Calculamos el tiempo en que el duckiebot se demoraba en dar una vuelta completa.
+* Se agregó la función tiempo:
 ```py
 def tiempo(angulo):
 			return 1000 * angulo / ((2 * math.pi)/1.2)
 ```
+La cual fue utilizada para obtener el tiempo en que se demora en dar una vuelta con cierto ángulo.
+* Se agregaron listas con los sinónimos de cada palabra clave para que si se identifica alguna de estas palabras, se realice la instrucción.
+´´´py
+if texto in izquierda:
+			self.instrucciones.append(inst_inversa["izquierda"])	
 
-> Se completaron las tareas asignadas en la planificación y se avanzó en lo planificado para la semana siguiente. ✅
+			msg_rueda = Twist2DStamped()
+			msg_rueda.v = self.vel_lineal
+
+			t_actual = time()
+			t_final = t_actual
+
+			while (t_final - t_actual) <= tiempo(math.pi / 4):
+				t_final = time()
+				msg_rueda.omega = 1 
+
+			self.pub_control.publish(msg_rueda)
+```
 
 ### 🚧 Dificultades
 Algunas dificultades que tuvimos al implementar este código fueron:
 * Al recibir una instrucción, la instrucción sólo se ejecutaba por un periodo corto de tiempo.
 * Si el duckiebot recibía una instrucción con una letra o dos de diferencia con respecto a las palabras clave, el duckiebot no ejecutaba la instrucción.
+* **¿Qué más pongo?**
+
+### 💻 Posterior a la sesión
+* Implementamos la función levenshtein la cual calcula la distancia entre dos strings utilizando la distancia de Levenshtein.
+* Agregamos la función ` ejecutar_instruccion(self, texto, instruccion, v_lin, v_ang, t)` la cual ejecuta una instruccion que se haya pedido, devolviendo False si NO coincide y True si es la indicada. Aquí se utilizó la función anterior para que la función se ejecute aunque haya un error pequeño en la palabra detectada. 
+* Modificamos la función `callback_voz(self, msg)` de forma en que se simplifica la forma de agregar nuevas instrucciones:
+´´´py
+def callback_voz(self, msg):
+		texto = msg.data
+		
+		instrucciones = ["avanzar", "retroceder", "izquierda", "derecha", "frenar", "voltear"]
+		
+		# Propiedades de cada accion 
+		# Tiene la forma [vel_lineal, vel_angular, tiempo]
+		propiedades = {
+			"avanzar": [-1, self.vel_angular, 5],
+			"retroceder": [1, self.vel_angular, 5],
+			"izquierda": [self.vel_lineal, 1, self.tiempo(math.pi / 4)],
+			"derecha": [self.vel_lineal, -1, self.tiempo(math.pi / 4)],
+			"frenar": [0, 0, 0],
+			"voltear": [self.vel_lineal, 1, self.tiempo(math.pi)]
+		}
+		
+		for inst in instrucciones:
+			prop_inst = propiedades[inst]
+			
+			# Extraemos las velocidades y el tiempo de ejecucion
+			v_lin, v_ang, tiempo = prop_inst
+			
+			# Si la instruccion se ejecuta, paramos (porque era la indicada)
+			if self.ejecutar_instruccion(texto, inst, v_lin, v_ang, tiempo):
+				return 
+```
+> Se completaron las tareas asignadas en la planificación y se avanzó en lo planificado para la semana siguiente. ✅
 
 ### ➡️ Observaciones
+Dejamos propuesto para la siguiente sesión la implementación de la función volver que deshace el último movimiento y la función baile.
