@@ -14,6 +14,7 @@ def tiempo(angulo):
 
 La cual fue utilizada para obtener el tiempo en que se demora en dar una vuelta con cierto ángulo.
 * Se agregaron listas con los sinónimos de cada palabra clave para que si se identifica alguna de estas palabras, se realice la instrucción.
+*Luego, las funciones se implementaron de la siguiente forma:
 
 ```py
 if texto in izquierda:
