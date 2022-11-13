@@ -5,8 +5,10 @@ Se realizó una [lista](https://docs.google.com/document/d/1Bacqa_tF4BXtwIa3GspW
 
 ### 💬 Actividades de la sesión
 Se agregó la función tiempo:
-`def tiempo(angulo):
-			return 1000 * angulo / ((2 * math.pi)/1.2)`
+```py
+def tiempo(angulo):
+			return 1000 * angulo / ((2 * math.pi)/1.2)
+```
 
 > Se completaron las tareas asignadas en la planificación y se avanzó en lo planificado para la semana siguiente. ✅
 
