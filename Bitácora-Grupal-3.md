@@ -22,7 +22,7 @@ Para la sesión, existieron dificultades en:
 * **Demora en procesamiento de instrucciones** Creemos que por la conexión a internet, puesto que la librería `speech_recognition` lo utiliza, hay demoras en el procesamiento de las palabras dichas al Duckiebot, estas demoras son totalmente aleatorias demorando hasta 5 minutos algunas veces, mientras que otras es instantáneo y fluido en tandas de más de 10 instrucciones.
 
 ### ➡️ Observaciones
-Presentamos nuetro proyecto ante muchos abuelitos, guíados por el profesor Aceituno, y la exposición fue un éxito, mostrando de manera efectiva el manejo remoto y por voz del Duckiebot.
+Presentamos nuestro proyecto ante muchos abuelitos, guíados por el profesor Aceituno, y la exposición fue un éxito, mostrando de manera efectiva el manejo remoto y por voz del Duckiebot.
 > Para las próximas semanas se implementará la función de frenado y una de baile
 
 
