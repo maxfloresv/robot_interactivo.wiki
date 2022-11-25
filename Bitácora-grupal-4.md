@@ -4,7 +4,7 @@
 Esta semana buscamos el módulo para la traducción de texto a voz e implementamos esto creando un nodo de ROS para que el duckiebot envíe un mensaje de voz. Para esto, importamos la librería:
 * **pyttsx3** (Text-to-speech): Hace que el Duckiebot pueda emitir frases.
  
-Probamos el funcionamiento del código con un parlante conectado al duckiebot el cual respondía un texto ingresado y bailaba al recibir la instrucción 'bailar'.
+Probamos el funcionamiento del código con un parlante conectado al duckiebot el cual respondía un texto ingresado y bailaba al recibir la instrucción " bailar ".
 > Las tareas asignadas en la [planificación](https://docs.google.com/spreadsheets/d/1y9eH0YocdEpIKPlwLMZI3NYAy2QSoQ-naXW7haQ45aI/edit#gid=0) para esta semana fueron completadas. ✅
 
 ### 🚧 Dificultades
