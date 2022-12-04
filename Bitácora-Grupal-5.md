@@ -2,7 +2,7 @@
 
 ### 💬 Actividades de la semana
 Esta semana [última capacitación] nos enfocamos en solucionar errores que habían en el proyecto. Algunos de los más importantes son:
-* _Eliminación de las instrucciones múltiples._ Como fue mencionado en la bitácora anterior, nos dimos cuenta que ROS solo ejecuta instrucciones secuencialmente (o sea, espera a que termine una para ejecutar otra), entonces tuvimos que eliminar las instrucciones que sí o sí se programaron para ejectuarse con otra en simultáneo (aparte del freno).
+* _Eliminación de las instrucciones múltiples._ Como fue mencionado en la bitácora anterior, nos dimos cuenta que ROS solo ejecuta instrucciones secuencialmente (o sea, espera a que termine una para ejecutar otra), entonces tuvimos que eliminar las instrucciones que sí o sí se programaron para ejecutarse con otra en simultáneo (aparte del freno).
 
 También, agregamos complejidad a las funciones actuales:
 * _Avanzar y retroceder funcionan con tiempo personalizado._ Cuando el Duckiebot recibe alguna de estas instrucciones, le pregunta al usuario cuántos segundos quiere que se ejecute. Está implementado de tal manera que instrucciones que no sean números no sean leídas, y el Duckiebot no avance ni retroceda hasta que se diga un número entero positivo.
